@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" xml:lang="ja" role="img" aria-labelledby="title">
+  <title id="title">年末のアカウント大掃除</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e0fa9c"/>
+      <stop offset="1" stop-color="#9bdb3d"/>
+    </linearGradient>
+    <pattern id="pixels" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="3" height="3" fill="#28621f" opacity=".16"/>
+    </pattern>
+    <path id="row" d="M0 0h1048l16 16v50H0Z"/>
+    <rect id="box" width="27" height="27" rx="4" fill="none" stroke="#347626" stroke-width="4"/>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <rect width="1200" height="675" fill="url(#pixels)"/>
+  <path d="M0 0h1200v116l-43 43H0Z" fill="#122d20"/>
+  <path d="M0 154h1155l45-45v9l-42 42H0Z" fill="#60b525"/>
+  <path d="M69 30h77v5H69Zm84 0h17v5h-17Zm24 0h7v5h-7Z" fill="#a8ed53"/>
+
+  <g font-family="Noto Sans CJK JP, sans-serif">
+    <text x="68" y="109" fill="#f4ffe4" font-size="67" font-weight="900">年末のアカウント大掃除</text>
+
+    <!-- Original pixel-art broom and sparkle. -->
+    <g transform="translate(975 32) scale(3.5)" shape-rendering="crispEdges" aria-hidden="true">
+      <path d="M11 16h3v-3h3v-3h3V7h3V4h3V1h4v4h-3v3h-3v3h-3v3h-3v3h-3v3h-4Z" fill="#c8fa76"/>
+      <path d="M11 15h4v3h3v4h-3v3h-3v3h-3v3H3v-3H0v-6h3v-3h4v-2h4Z" fill="#f4d262"/>
+      <path d="M7 21h3v3H7v3H4v-3h3Zm5 3h3v3h-3v3H9v-3h3Z" fill="#ae7027"/>
+      <path d="M36 10h2v4h4v2h-4v4h-2v-4h-4v-2h4Zm-8 13h2v2h-2Z" fill="#9deb57"/>
+    </g>
+
+    <g fill="#f8ffe9" stroke="#5e9e36" stroke-width="2">
+      <use href="#row" x="68" y="185"/>
+      <use href="#row" x="68" y="265"/>
+      <use href="#row" x="68" y="345"/>
+      <use href="#row" x="68" y="425"/>
+      <use href="#row" x="68" y="505"/>
+    </g>
+    <g aria-hidden="true">
+      <use href="#box" x="96" y="205"/>
+      <use href="#box" x="96" y="285"/>
+      <use href="#box" x="96" y="365"/>
+      <use href="#box" x="96" y="445"/>
+      <use href="#box" x="96" y="525"/>
+    </g>
+    <g fill="#122d20" font-size="42" font-weight="700">
+      <text x="149" y="233">パスワードの使い回し、やめた？</text>
+      <text x="149" y="313">2段階認証、オンになってる？</text>
+      <text x="149" y="393">使ってない連携アプリ、外した？</text>
+      <text x="149" y="473">登録メールアドレス、今も使ってる？</text>
+      <text x="149" y="553">知らない人からのDMのリンク、開いてない？</text>
+    </g>
+
+    <path d="M0 603h1118l24-24h58v96H0Z" fill="#122d20"/>
+    <path d="m1127 627 24-24h10l-24 24Zm18 0 24-24h10l-24 24Z" fill="#a8ed53"/>
+    <text x="68" y="648" fill="#e3faa9" font-size="28" font-weight="700" xml:space="preserve">WRゲーマー応援部 ｜ #ウェブルート</text>
+  </g>
+</svg>
